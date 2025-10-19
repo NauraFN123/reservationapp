@@ -1,0 +1,8 @@
+# Dependencies
+/node_modules
+
+# Next.js Build/Cache
+/.next/
+
+# Golang Binaries/Cache
+/bin/
